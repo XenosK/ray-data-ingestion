@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}登录 - Ray Job 管理平台{% endblock %}
+
+{% block content %}
+<div class="card" style="max-width: 400px; margin: 100px auto;">
+    <h1 style="text-align: center;">Ray Job 管理平台</h1>
+    <h2 style="text-align: center; font-size: 1.2em; color: #666; margin-bottom: 30px;">请登录</h2>
+    
+    <form method="POST" action="{{ url_for('login') }}">
+        <div class="form-group">
+            <label for="username">用户名：</label>
+            <input type="text" id="username" name="username" required autofocus>
+        </div>
+        
+        <div class="form-group">
+            <label for="password">密码：</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%;">登录</button>
+    </form>
+    
+    <div style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 5px; font-size: 14px; color: #666;">
+        <strong>测试账号：</strong><br>
+        用户名: admin / 密码: admin123<br>
+        用户名: user / 密码: user123
+    </div>
+</div>
+{% endblock %}
+
